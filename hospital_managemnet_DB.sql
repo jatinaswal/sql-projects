@@ -102,7 +102,7 @@ INSERT INTO admissions VALUES
 (114, '2025-10-15', '2025-10-18', 'Migraine', 2),
 (115, '2025-10-22', '2025-10-28', 'Skin Rash', 6);
 
--- ============= Queries:- ===============
+-- ============= Queies:- ===============
 
 -- 1. Number of patients per province:
 select 
