@@ -129,27 +129,27 @@ INSERT INTO sales (sale_date, product_id, salesperson_id, customer_id, quantity,
 
 -- =============== Queries:- ===============
 
--- 1️. Total Sales Revenue
+-- 1. Total Sales Revenue
 select 
 	 SUM(total_amount) as total_revenue 
 from sales;
 
--- 2️. Total Quantity Sold
+-- 2. Total Quantity Sold
 select
      SUM(quantity) as total_units_sold 
 from sales;
 
--- 3️. Total Number of Transactions
+-- 3. Total Number of Transactions
 select
     count(*) as tal_sales_count
 from sales;
 
--- 4️. Average Order Value
+-- 4. Average Order Value
 select 
      avg(total_amount) as avg_order_value 
 from sales;
 
--- 5️. Highest Single Sale
+-- 5. Highest Single Sale
 select * from sales 
 order by total_amount desc
 limit 1;
